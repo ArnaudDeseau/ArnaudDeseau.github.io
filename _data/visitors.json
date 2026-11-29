@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 280,
+  "total": 286,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 130
+      "count": 135
     },
     {
       "code": "US",
@@ -177,6 +177,12 @@
       "count": 1
     },
     {
+      "code": "HK",
+      "num": "344",
+      "name": "Hong Kong",
+      "count": 1
+    },
+    {
       "code": "ID",
       "num": "360",
       "name": "Indonesia",
@@ -249,5 +255,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-11-27"
+  "updated": "2026-11-29"
 }
