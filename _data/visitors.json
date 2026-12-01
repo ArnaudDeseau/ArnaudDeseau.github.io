@@ -1,18 +1,18 @@
 {
   "since": "2026-10-13",
-  "total": 287,
+  "total": 292,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 136
+      "count": 137
     },
     {
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 51
+      "count": 52
     },
     {
       "code": "BE",
@@ -27,6 +27,12 @@
       "count": 10
     },
     {
+      "code": "KR",
+      "num": "410",
+      "name": "South Korea",
+      "count": 9
+    },
+    {
       "code": "SC",
       "num": "690",
       "name": "Seychelles",
@@ -36,12 +42,6 @@
       "code": "DE",
       "num": "276",
       "name": "Germany",
-      "count": 6
-    },
-    {
-      "code": "KR",
-      "num": "410",
-      "name": "South Korea",
       "count": 6
     },
     {
