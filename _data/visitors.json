@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 292,
+  "total": 293,
   "countries": [
     {
       "code": "FR",
@@ -93,6 +93,12 @@
       "count": 2
     },
     {
+      "code": "HK",
+      "num": "344",
+      "name": "Hong Kong",
+      "count": 2
+    },
+    {
       "code": "LT",
       "num": "440",
       "name": "Republic of Lithuania",
@@ -177,12 +183,6 @@
       "count": 1
     },
     {
-      "code": "HK",
-      "num": "344",
-      "name": "Hong Kong",
-      "count": 1
-    },
-    {
       "code": "ID",
       "num": "360",
       "name": "Indonesia",
@@ -255,5 +255,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
