@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 293,
+  "total": 294,
   "countries": [
     {
       "code": "FR",
@@ -207,6 +207,12 @@
       "count": 1
     },
     {
+      "code": "MX",
+      "num": "484",
+      "name": "Mexico",
+      "count": 1
+    },
+    {
       "code": "MY",
       "num": "458",
       "name": "Malaysia",
@@ -255,5 +261,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
