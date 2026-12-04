@@ -1,24 +1,24 @@
 {
   "since": "2026-10-13",
-  "total": 301,
+  "total": 306,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 143
+      "count": 144
     },
     {
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 53
+      "count": 55
     },
     {
       "code": "BE",
       "num": "056",
       "name": "Belgium",
-      "count": 10
+      "count": 12
     },
     {
       "code": "GB",
@@ -261,5 +261,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
