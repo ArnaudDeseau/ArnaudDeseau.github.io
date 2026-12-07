@@ -1,18 +1,18 @@
 {
   "since": "2026-10-13",
-  "total": 318,
+  "total": 322,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 151
+      "count": 153
     },
     {
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 58
+      "count": 59
     },
     {
       "code": "BE",
@@ -114,6 +114,12 @@
       "code": "NO",
       "num": "578",
       "name": "Norway",
+      "count": 2
+    },
+    {
+      "code": "SG",
+      "num": "702",
+      "name": "Singapore",
       "count": 2
     },
     {
@@ -243,12 +249,6 @@
       "count": 1
     },
     {
-      "code": "SG",
-      "num": "702",
-      "name": "Singapore",
-      "count": 1
-    },
-    {
       "code": "TR",
       "num": "792",
       "name": "Turkey",
@@ -261,5 +261,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
 }
