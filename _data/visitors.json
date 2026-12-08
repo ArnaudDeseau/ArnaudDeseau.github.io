@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 327,
+  "total": 328,
   "countries": [
     {
       "code": "FR",
@@ -69,16 +69,16 @@
       "count": 4
     },
     {
+      "code": "IT",
+      "num": "380",
+      "name": "Italy",
+      "count": 4
+    },
+    {
       "code": "JP",
       "num": "392",
       "name": "Japan",
       "count": 4
-    },
-    {
-      "code": "IT",
-      "num": "380",
-      "name": "Italy",
-      "count": 3
     },
     {
       "code": "NL",
