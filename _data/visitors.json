@@ -1,18 +1,18 @@
 {
   "since": "2026-10-13",
-  "total": 322,
+  "total": 327,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 153
+      "count": 155
     },
     {
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 59
+      "count": 60
     },
     {
       "code": "BE",
@@ -45,6 +45,12 @@
       "count": 6
     },
     {
+      "code": "ES",
+      "num": "724",
+      "name": "Spain",
+      "count": 6
+    },
+    {
       "code": "BR",
       "num": "076",
       "name": "Brazil",
@@ -55,12 +61,6 @@
       "num": "124",
       "name": "Canada",
       "count": 5
-    },
-    {
-      "code": "ES",
-      "num": "724",
-      "name": "Spain",
-      "count": 4
     },
     {
       "code": "IN",
@@ -261,5 +261,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
