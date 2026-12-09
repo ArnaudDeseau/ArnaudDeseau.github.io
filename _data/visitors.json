@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 328,
+  "total": 331,
   "countries": [
     {
       "code": "FR",
@@ -24,7 +24,7 @@
       "code": "GB",
       "num": "826",
       "name": "United Kingdom",
-      "count": 10
+      "count": 11
     },
     {
       "code": "KR",
@@ -84,6 +84,12 @@
       "code": "NL",
       "num": "528",
       "name": "Netherlands",
+      "count": 3
+    },
+    {
+      "code": "PT",
+      "num": "620",
+      "name": "Portugal",
       "count": 3
     },
     {
@@ -243,12 +249,6 @@
       "count": 1
     },
     {
-      "code": "PT",
-      "num": "620",
-      "name": "Portugal",
-      "count": 1
-    },
-    {
       "code": "TR",
       "num": "792",
       "name": "Turkey",
@@ -261,5 +261,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-08"
+  "updated": "2026-12-09"
 }
