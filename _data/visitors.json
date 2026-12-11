@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 338,
+  "total": 339,
   "countries": [
     {
       "code": "FR",
@@ -63,15 +63,15 @@
       "count": 5
     },
     {
-      "code": "IN",
-      "num": "356",
-      "name": "India",
-      "count": 4
-    },
-    {
       "code": "IT",
       "num": "380",
       "name": "Italy",
+      "count": 5
+    },
+    {
+      "code": "IN",
+      "num": "356",
+      "name": "India",
       "count": 4
     },
     {
@@ -261,5 +261,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
