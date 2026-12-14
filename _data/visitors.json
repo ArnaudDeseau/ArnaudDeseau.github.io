@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 345,
+  "total": 352,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 162
+      "count": 166
     },
     {
       "code": "US",
@@ -93,6 +93,12 @@
       "count": 3
     },
     {
+      "code": "TN",
+      "num": "788",
+      "name": "Tunisia",
+      "count": 3
+    },
+    {
       "code": "CD",
       "num": "180",
       "name": "DR Congo",
@@ -123,6 +129,12 @@
       "count": 2
     },
     {
+      "code": "NZ",
+      "num": "554",
+      "name": "New Zealand",
+      "count": 2
+    },
+    {
       "code": "SG",
       "num": "702",
       "name": "Singapore",
@@ -132,12 +144,6 @@
       "code": "TH",
       "num": "764",
       "name": "Thailand",
-      "count": 2
-    },
-    {
-      "code": "TN",
-      "num": "788",
-      "name": "Tunisia",
       "count": 2
     },
     {
@@ -261,5 +267,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-13"
+  "updated": "2026-12-14"
 }
