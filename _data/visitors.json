@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 354,
+  "total": 355,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 167
+      "count": 168
     },
     {
       "code": "US",
