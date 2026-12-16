@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 355,
+  "total": 358,
   "countries": [
     {
       "code": "FR",
@@ -90,6 +90,12 @@
       "code": "PT",
       "num": "620",
       "name": "Portugal",
+      "count": 3
+    },
+    {
+      "code": "SE",
+      "num": "752",
+      "name": "Sweden",
       "count": 3
     },
     {
@@ -273,5 +279,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-16"
 }
