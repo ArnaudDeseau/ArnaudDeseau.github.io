@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 361,
+  "total": 363,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 170
+      "count": 171
     },
     {
       "code": "US",
@@ -153,6 +153,12 @@
       "count": 2
     },
     {
+      "code": "VN",
+      "num": "704",
+      "name": "Vietnam",
+      "count": 2
+    },
+    {
       "code": "AR",
       "num": "032",
       "name": "Argentina",
@@ -264,12 +270,6 @@
       "code": "TR",
       "num": "792",
       "name": "Turkey",
-      "count": 1
-    },
-    {
-      "code": "VN",
-      "num": "704",
-      "name": "Vietnam",
       "count": 1
     },
     {
