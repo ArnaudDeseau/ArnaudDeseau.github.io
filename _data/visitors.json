@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 368,
+  "total": 376,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 173
+      "count": 180
     },
     {
       "code": "US",
@@ -51,6 +51,12 @@
       "count": 6
     },
     {
+      "code": "JP",
+      "num": "392",
+      "name": "Japan",
+      "count": 6
+    },
+    {
       "code": "BR",
       "num": "076",
       "name": "Brazil",
@@ -66,12 +72,6 @@
       "code": "IT",
       "num": "380",
       "name": "Italy",
-      "count": 5
-    },
-    {
-      "code": "JP",
-      "num": "392",
-      "name": "Japan",
       "count": 5
     },
     {
@@ -279,5 +279,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
