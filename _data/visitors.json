@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 385,
+  "total": 386,
   "countries": [
     {
       "code": "FR",
@@ -33,6 +33,12 @@
       "count": 10
     },
     {
+      "code": "BR",
+      "num": "076",
+      "name": "Brazil",
+      "count": 7
+    },
+    {
       "code": "JP",
       "num": "392",
       "name": "Japan",
@@ -43,12 +49,6 @@
       "num": "690",
       "name": "Seychelles",
       "count": 7
-    },
-    {
-      "code": "BR",
-      "num": "076",
-      "name": "Brazil",
-      "count": 6
     },
     {
       "code": "DE",
