@@ -1,18 +1,18 @@
 {
   "since": "2026-10-13",
-  "total": 379,
+  "total": 385,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 181
+      "count": 183
     },
     {
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 66
+      "count": 67
     },
     {
       "code": "BE",
@@ -45,6 +45,12 @@
       "count": 7
     },
     {
+      "code": "BR",
+      "num": "076",
+      "name": "Brazil",
+      "count": 6
+    },
+    {
       "code": "DE",
       "num": "276",
       "name": "Germany",
@@ -55,12 +61,6 @@
       "num": "724",
       "name": "Spain",
       "count": 6
-    },
-    {
-      "code": "BR",
-      "num": "076",
-      "name": "Brazil",
-      "count": 5
     },
     {
       "code": "CA",
@@ -105,6 +105,12 @@
       "count": 3
     },
     {
+      "code": "VN",
+      "num": "704",
+      "name": "Vietnam",
+      "count": 3
+    },
+    {
       "code": "CD",
       "num": "180",
       "name": "DR Congo",
@@ -129,6 +135,12 @@
       "count": 2
     },
     {
+      "code": "MX",
+      "num": "484",
+      "name": "Mexico",
+      "count": 2
+    },
+    {
       "code": "NO",
       "num": "578",
       "name": "Norway",
@@ -150,12 +162,6 @@
       "code": "TH",
       "num": "764",
       "name": "Thailand",
-      "count": 2
-    },
-    {
-      "code": "VN",
-      "num": "704",
-      "name": "Vietnam",
       "count": 2
     },
     {
@@ -237,12 +243,6 @@
       "count": 1
     },
     {
-      "code": "MX",
-      "num": "484",
-      "name": "Mexico",
-      "count": 1
-    },
-    {
       "code": "MY",
       "num": "458",
       "name": "Malaysia",
@@ -279,5 +279,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }
