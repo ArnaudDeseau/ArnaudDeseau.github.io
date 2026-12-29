@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 417,
+  "total": 422,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 206
+      "count": 207
     },
     {
       "code": "US",
@@ -30,7 +30,7 @@
       "code": "JP",
       "num": "392",
       "name": "Japan",
-      "count": 10
+      "count": 11
     },
     {
       "code": "KR",
@@ -69,16 +69,16 @@
       "count": 5
     },
     {
+      "code": "IN",
+      "num": "356",
+      "name": "India",
+      "count": 5
+    },
+    {
       "code": "IT",
       "num": "380",
       "name": "Italy",
       "count": 5
-    },
-    {
-      "code": "IN",
-      "num": "356",
-      "name": "India",
-      "count": 4
     },
     {
       "code": "VN",
@@ -237,6 +237,12 @@
       "count": 1
     },
     {
+      "code": "KE",
+      "num": "404",
+      "name": "Kenya",
+      "count": 1
+    },
+    {
       "code": "MA",
       "num": "504",
       "name": "Morocco",
@@ -267,6 +273,12 @@
       "count": 1
     },
     {
+      "code": "SA",
+      "num": "682",
+      "name": "Saudi Arabia",
+      "count": 1
+    },
+    {
       "code": "TR",
       "num": "792",
       "name": "Turkey",
@@ -279,5 +291,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-28"
+  "updated": "2026-12-29"
 }
