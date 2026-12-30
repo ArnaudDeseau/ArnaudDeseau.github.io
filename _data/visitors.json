@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 426,
+  "total": 428,
   "countries": [
     {
       "code": "FR",
@@ -12,7 +12,7 @@
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 70
+      "count": 71
     },
     {
       "code": "BE",
@@ -45,6 +45,12 @@
       "count": 8
     },
     {
+      "code": "ES",
+      "num": "724",
+      "name": "Spain",
+      "count": 7
+    },
+    {
       "code": "SC",
       "num": "690",
       "name": "Seychelles",
@@ -54,12 +60,6 @@
       "code": "DE",
       "num": "276",
       "name": "Germany",
-      "count": 6
-    },
-    {
-      "code": "ES",
-      "num": "724",
-      "name": "Spain",
       "count": 6
     },
     {
