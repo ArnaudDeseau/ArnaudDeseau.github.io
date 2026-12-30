@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 424,
+  "total": 426,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 207
+      "count": 208
     },
     {
       "code": "US",
@@ -117,6 +117,12 @@
       "count": 2
     },
     {
+      "code": "CN",
+      "num": "156",
+      "name": "China",
+      "count": 2
+    },
+    {
       "code": "HK",
       "num": "344",
       "name": "Hong Kong",
@@ -192,12 +198,6 @@
       "code": "BY",
       "num": "112",
       "name": "Belarus",
-      "count": 1
-    },
-    {
-      "code": "CN",
-      "num": "156",
-      "name": "China",
       "count": 1
     },
     {
@@ -297,5 +297,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-29"
+  "updated": "2026-12-30"
 }
