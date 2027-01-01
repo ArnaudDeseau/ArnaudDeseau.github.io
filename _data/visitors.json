@@ -1,6 +1,6 @@
 {
   "since": "2026-10-13",
-  "total": 429,
+  "total": 431,
   "countries": [
     {
       "code": "FR",
@@ -12,7 +12,7 @@
       "code": "US",
       "num": "840",
       "name": "United States",
-      "count": 72
+      "count": 73
     },
     {
       "code": "BE",
@@ -87,6 +87,12 @@
       "count": 4
     },
     {
+      "code": "MX",
+      "num": "484",
+      "name": "Mexico",
+      "count": 3
+    },
+    {
       "code": "NL",
       "num": "528",
       "name": "Netherlands",
@@ -138,12 +144,6 @@
       "code": "MO",
       "num": "446",
       "name": "Macao",
-      "count": 2
-    },
-    {
-      "code": "MX",
-      "num": "484",
-      "name": "Mexico",
       "count": 2
     },
     {
@@ -297,5 +297,5 @@
       "count": 1
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
