@@ -1,12 +1,12 @@
 {
   "since": "2026-10-13",
-  "total": 431,
+  "total": 435,
   "countries": [
     {
       "code": "FR",
       "num": "250",
       "name": "France",
-      "count": 208
+      "count": 211
     },
     {
       "code": "US",
@@ -111,6 +111,12 @@
       "count": 3
     },
     {
+      "code": "SG",
+      "num": "702",
+      "name": "Singapore",
+      "count": 3
+    },
+    {
       "code": "TN",
       "num": "788",
       "name": "Tunisia",
@@ -156,12 +162,6 @@
       "code": "NZ",
       "num": "554",
       "name": "New Zealand",
-      "count": 2
-    },
-    {
-      "code": "SG",
-      "num": "702",
-      "name": "Singapore",
       "count": 2
     },
     {
